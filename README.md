@@ -103,8 +103,8 @@ TrustVault provides secure document management through authentication, access co
 
 It demonstrates full-stack development and practical application security.
 
-#GIT REPO : 
-#LIVE DEMO :
+#GIT REPO : https://github.com/sksameer45/TrustVault/tree/main
+#LIVE DEMO : https://trustvault-secure-do-4t4q.bolt.host
 
 ## Author
 
