@@ -1,0 +1,4 @@
+project_id = "ezjyngmwmipcvllpkllc"
+
+[functions.serve-document]
+verify_jwt = true
